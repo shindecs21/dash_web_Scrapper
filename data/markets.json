@@ -1,6 +1,6 @@
 {
   "source": "yahoo-finance",
-  "scrapedAt": "2026-12-11T16:43:34.876Z",
+  "scrapedAt": "2026-12-12T15:45:27.655Z",
   "marketState": "regular",
   "indices": [
     {
@@ -8,17 +8,17 @@
       "label": "Nifty 50",
       "symbol": "^NSEI",
       "price": 25921.8,
-      "change": -41.5,
-      "changePercent": -0.1598410063435696,
+      "change": 202.39999999999782,
+      "changePercent": 0.7869545945861793,
       "currency": "INR"
     },
     {
       "id": "sensex",
       "label": "Sensex",
       "symbol": "^BSESN",
-      "price": 84623.56,
-      "change": 111.05999999999767,
-      "changePercent": 0.13141251294186976,
+      "price": 84605.19,
+      "change": 765.3899999999994,
+      "changePercent": 0.9129196395983762,
       "currency": "INR"
     },
     {
@@ -26,17 +26,17 @@
       "label": "Bank Nifty",
       "symbol": "^NSEBANK",
       "price": 64552.9,
-      "change": 257,
-      "changePercent": 0.39971444524456456,
+      "change": 683.3000000000029,
+      "changePercent": 1.0698360409334065,
       "currency": "INR"
     },
     {
       "id": "usdInr",
       "label": "USD/INR",
       "symbol": "INR=X",
-      "price": 92.318,
-      "change": -0.33899999999999864,
-      "changePercent": -0.36586550395544715,
+      "price": 92.42,
+      "change": -0.23699999999999477,
+      "changePercent": -0.2557820779865469,
       "currency": "INR"
     }
   ],
