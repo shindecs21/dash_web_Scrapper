@@ -1,42 +1,42 @@
 {
   "source": "yahoo-finance",
-  "scrapedAt": "2026-12-16T12:39:06.129Z",
+  "scrapedAt": "2026-12-17T07:29:31.822Z",
   "marketState": "regular",
   "indices": [
     {
       "id": "nifty",
       "label": "Nifty 50",
       "symbol": "^NSEI",
-      "price": 25666.7,
-      "change": -233.89999999999782,
-      "changePercent": -0.903067882597306,
+      "price": 25644.25,
+      "change": -22.450000000000728,
+      "changePercent": -0.08746741887348482,
       "currency": "INR"
     },
     {
       "id": "sensex",
       "label": "Sensex",
       "symbol": "^BSESN",
-      "price": 83528.36,
-      "change": -931.5500000000029,
-      "changePercent": -1.1029493164271698,
+      "price": 83541.42,
+      "change": 4.099999999991269,
+      "changePercent": 0.004907986035452501,
       "currency": "INR"
     },
     {
       "id": "bankNifty",
       "label": "Bank Nifty",
       "symbol": "^NSEBANK",
-      "price": 63250.95,
-      "change": -830.8000000000029,
-      "changePercent": -1.296468963472444,
+      "price": 63513.45,
+      "change": 262.5,
+      "changePercent": 0.41501352944105974,
       "currency": "INR"
     },
     {
       "id": "usdInr",
       "label": "USD/INR",
       "symbol": "INR=X",
-      "price": 92.08,
-      "change": 0.09999999999999432,
-      "changePercent": 0.1087192868014724,
+      "price": 92.2,
+      "change": 0.12000000000000455,
+      "changePercent": 0.13032145960035246,
       "currency": "INR"
     }
   ],
@@ -45,45 +45,45 @@
       "id": "RELIANCE.NS",
       "label": "Reliance",
       "symbol": "RELIANCE.NS",
-      "price": 1240,
-      "change": -31,
-      "changePercent": -2.4390243902439024,
+      "price": 1244.1,
+      "change": 4.099999999999909,
+      "changePercent": 0.33064516129031524,
       "currency": "INR"
     },
     {
       "id": "TCS.NS",
       "label": "TCS",
       "symbol": "TCS.NS",
-      "price": 2562.1,
-      "change": -67.90000000000009,
-      "changePercent": -2.581749049429661,
+      "price": 2533.3,
+      "change": -28.799999999999727,
+      "changePercent": -1.1240779048436722,
       "currency": "INR"
     },
     {
       "id": "INFY.NS",
       "label": "Infosys",
       "symbol": "INFY.NS",
-      "price": 1127.8,
-      "change": -36.299999999999955,
-      "changePercent": -3.1182888068035353,
+      "price": 1112.9,
+      "change": -14.899999999999864,
+      "changePercent": -1.3211562333746998,
       "currency": "INR"
     },
     {
       "id": "HDFCBANK.NS",
       "label": "HDFC Bank",
       "symbol": "HDFCBANK.NS",
-      "price": 879,
-      "change": 4.7999999999999545,
-      "changePercent": 0.5490734385724039,
+      "price": 873.45,
+      "change": -5.5499999999999545,
+      "changePercent": -0.6313993174061382,
       "currency": "INR"
     },
     {
       "id": "ICICIBANK.NS",
       "label": "ICICI Bank",
       "symbol": "ICICIBANK.NS",
-      "price": 1633.3,
-      "change": -34.200000000000045,
-      "changePercent": -2.0509745127436307,
+      "price": 1653.2,
+      "change": 19.90000000000009,
+      "changePercent": 1.2183922120859665,
       "currency": "INR"
     }
   ]
