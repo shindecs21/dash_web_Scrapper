@@ -1,6 +1,6 @@
 {
   "source": "yahoo-finance",
-  "scrapedAt": "2026-12-19T06:37:25.287Z",
+  "scrapedAt": "2026-12-20T06:46:20.595Z",
   "marketState": "regular",
   "indices": [
     {
@@ -8,8 +8,8 @@
       "label": "Nifty 50",
       "symbol": "^NSEI",
       "price": 25728.55,
-      "change": 68.34999999999854,
-      "changePercent": 0.2663658116460454,
+      "change": 61.849999999998545,
+      "changePercent": 0.24097371302114626,
       "currency": "INR"
     },
     {
@@ -26,8 +26,8 @@
       "label": "Bank Nifty",
       "symbol": "^NSEBANK",
       "price": 63909.6,
-      "change": 329.79999999999563,
-      "changePercent": 0.5187182092425513,
+      "change": 658.6999999999971,
+      "changePercent": 1.0414081064459115,
       "currency": "INR"
     },
     {
