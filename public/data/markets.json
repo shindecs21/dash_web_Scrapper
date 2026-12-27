@@ -1,6 +1,6 @@
 {
   "source": "yahoo-finance",
-  "scrapedAt": "2026-12-26T07:30:27.800Z",
+  "scrapedAt": "2026-12-27T07:29:23.351Z",
   "marketState": "regular",
   "indices": [
     {
@@ -16,9 +16,9 @@
       "id": "sensex",
       "label": "Sensex",
       "symbol": "^BSESN",
-      "price": 82141.19,
-      "change": -824.1399999999994,
-      "changePercent": -0.9933546940631701,
+      "price": 82179.2,
+      "change": -786.1000000000058,
+      "changePercent": -0.9475045591349707,
       "currency": "INR"
     },
     {
